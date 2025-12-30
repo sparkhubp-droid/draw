@@ -1,23 +1,23 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>Connect The Dots Generator</title>
+  <title>Pencil Sketch to Dot Diagram</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<h2>Upload Image → Connect The Dots</h2>
+<h2>Upload Image → Pencil Sketch → Dot Diagram</h2>
 
-<input type="file" id="upload" accept="image/*">
-<br><br>
+<input type="file" id="upload" accept="image/*"><br><br>
 
 <label>Number of Dots:</label>
-<input type="number" id="dotsCount" value="100">
-<br><br>
+<input type="number" id="dotCount" value="150"><br><br>
 
-<button onclick="generateDots()">Generate Dot Diagram</button>
-<button onclick="savePNG()">Save PNG</button>
-<button onclick="savePDF()">Save PDF</button>
+<button onclick="makeSketch()">Generate Pencil Sketch</button>
+<button onclick="makeDots()">Convert to Dot Diagram</button><br><br>
+
+<button onclick="downloadPNG()">Download PNG</button>
+<button onclick="downloadPDF()">Download PDF</button>
 
 <br><br>
 <canvas id="canvas"></canvas>
